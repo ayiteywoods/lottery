@@ -1,0 +1,20 @@
+abstract final class AppRoutes {
+  static const splash = '/';
+  static const onboarding = '/onboarding';
+  static const login = '/login';
+  static const register = '/register';
+  static const otp = '/otp';
+  static const home = '/home';
+  static const games = '/home/games';
+  static const gamePlay = '/home/games/play/:gameId';
+  static const tickets = '/home/tickets';
+  static const ticketDetail = '/home/tickets/:ticketId';
+  static const wallet = '/home/wallet';
+  static const deposit = '/home/wallet/deposit';
+  static const withdraw = '/home/wallet/withdraw';
+  static const results = '/home/results';
+  static const profile = '/home/profile';
+  static const settings = '/home/profile/settings';
+  static const kyc = '/home/profile/kyc';
+  static const support = '/home/support';
+}
