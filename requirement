@@ -1,0 +1,248 @@
+Mobile App Requirements for Lottery Customers
+1. Introduction
+1.1 Purpose
+The purpose of this document is to define the requirements for a Lottery Customer Mobile Application that enables customers to register, fund their wallets, play lottery games, monitor results, and manage their accounts through Android and iOS devices.
+1.2 Objectives
+The application should:
+•	Provide a secure and convenient platform for lottery participation.
+•	Allow customers to purchase tickets anytime and anywhere.
+•	Support multiple payment channels.
+•	Deliver real-time notifications and results.
+•	Improve customer engagement and retention.
+ 
+2. Scope
+The mobile application will provide customers with the ability to:
+•	Create and manage accounts.
+•	Verify identity (KYC).
+•	Fund wallets.
+•	Purchase lottery tickets.
+•	Select numbers manually or automatically.
+•	View draw schedules and results.
+•	Receive winnings.
+•	Withdraw funds.
+•	Access transaction history.
+•	Receive notifications and promotions.
+•	Contact customer support.
+ 
+3. User Roles
+Primary User
+Lottery Customer
+Secondary Users
+•	Customer Support Agent
+•	System Administrator (through back-office system)
+ 
+4. Functional Requirements
+4.1 User Registration
+The system shall allow customers to:
+•	Register using:
+o	Mobile number
+o	Email address
+•	Create username and password.
+•	Accept Terms and Conditions.
+•	Verify account using OTP.
+Data Captured
+Field
+Full Name
+Date of Birth
+Gender
+Mobile Number
+Email Address
+National ID Number
+Address
+Password
+ 
+4.2 Login and Authentication
+The system shall:
+•	Allow login using:
+o	Mobile number
+o	Email
+o	Username
+•	Support biometric authentication:
+o	Fingerprint
+o	Face ID
+•	Support password reset.
+•	Lock account after multiple failed attempts.
+ 
+4.3 KYC Verification
+Customers shall upload:
+•	National ID card.
+•	Passport photograph.
+•	Proof of address (optional).
+Statuses
+•	Pending
+•	Approved
+•	Rejected
+ 
+4.4 Customer Dashboard
+The dashboard shall display:
+•	Wallet balance.
+•	Active tickets.
+•	Upcoming draws.
+•	Latest winning numbers.
+•	Bonus balance.
+•	Promotions.
+ 
+4.5 Wallet Management
+Customers shall be able to:
+Deposit Funds
+Through:
+•	Mobile Money
+•	Debit/Credit Cards
+•	Bank Transfer
+Withdraw Funds
+The system shall:
+•	Transfer winnings to registered accounts.
+•	Require OTP confirmation.
+Wallet Transactions
+Customers can view:
+•	Deposits
+•	Ticket purchases
+•	Winnings
+•	Withdrawals
+•	Bonuses
+ 
+4.6 Lottery Games
+The app shall support:
+Daily Draw
+Customers can:
+•	Choose numbers manually.
+•	Use Quick Pick.
+•	Select stake amount.
+•	Confirm purchase.
+Weekly Draw
+Jackpot Games
+Promotional Games
+ 
+4.7 Ticket Purchase
+The system shall:
+•	Generate ticket numbers.
+•	Generate unique ticket IDs.
+•	Display purchased tickets.
+•	Allow ticket sharing.
+•	Store ticket history.
+Ticket Information
+Field
+Ticket Number
+Draw Date
+Selected Numbers
+Stake Amount
+Potential Winnings
+Purchase Time
+Status
+ 
+4.8 Draw Schedule
+Customers shall view:
+•	Upcoming draws.
+•	Countdown timer.
+•	Closing time.
+•	Jackpot amount.
+ 
+4.9 Results Module
+The system shall:
+•	Display winning numbers.
+•	Show previous results.
+•	Search historical draws.
+•	Highlight winning tickets.
+ 
+4.10 Prize Management
+The application shall:
+•	Automatically calculate winnings.
+•	Credit customer wallet.
+•	Notify winners.
+•	Show prize history.
+ 
+4.11 Notifications
+Push notifications shall be sent for:
+•	Ticket purchase confirmation.
+•	Draw reminders.
+•	Winning alerts.
+•	Promotions.
+•	Wallet transactions.
+•	System announcements.
+ 
+4.12 Transaction History
+Customers shall view:
+•	Date and time.
+•	Transaction type.
+•	Amount.
+•	Reference number.
+•	Status.
+ 
+4.13 Promotions and Bonuses
+The app shall support:
+•	Welcome bonuses.
+•	Referral rewards.
+•	Loyalty points.
+•	Campaign promotions.
+ 
+4.14 Customer Support
+Customers shall:
+•	Submit complaints.
+•	Open support tickets.
+•	Access FAQs.
+•	Chat with support agents.
+•	Call support hotline.
+ 
+4.15 Responsible Gaming Features
+The application shall provide:
+•	Daily spending limits.
+•	Self-exclusion options.
+•	Account suspension request.
+•	Play history monitoring.
+•	Age verification (18+).
+ 
+4.16 Settings
+Customers shall manage:
+•	Profile information.
+•	Password changes.
+•	Notification preferences.
+•	Language settings.
+•	Security settings.
+ 
+
+6. Integration Requirements
+The mobile app shall integrate with:
+Lottery Core System
+•	Draw engine
+•	Ticket management
+•	Prize engine
+Payment Systems
+•	Mobile Money APIs
+•	Banks
+•	Card payment gateways
+Notification Services
+•	SMS gateway
+•	Email service
+•	Push notification service
+Identity Services
+•	OTP provider
+•	National ID verification service
+ 
+7. Reporting Features for Customers
+Customers can access:
+•	Ticket history reports.
+•	Winning history.
+•	Deposit and withdrawal statements.
+•	Bonus reports.
+ 
+8. Security Requirements
+The system shall:
+1.	Maintain audit logs.
+2.	Detect suspicious activities.
+3.	Prevent duplicate ticket purchases.
+4.	Implement session timeout.
+5.	Support device registration.
+6.	Encrypt sensitive customer data.
+ 
+
+10. Acceptance Criteria
+The system shall be considered successful when:
+•	Customers can register and verify accounts.
+•	Deposits and withdrawals function correctly.
+•	Tickets are purchased successfully.
+•	Results are displayed accurately.
+•	Winnings are credited automatically.
+•	Notifications are delivered in real time.
+•	Customer data remains secure.
+
+
